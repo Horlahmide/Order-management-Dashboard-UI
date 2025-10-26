@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Management Dashboard</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h2>Customer Info</h2>
+        </div>
+        <div class="customer-info">
+          <div class="customer-avatar">
+            <img src="./img/Profile-pic-1.jpg" alt="Customer Avatar" />
+          </div>
+          <div class="customer-details">
+            <h3>John Doe</h3>
+            <p>johndoe@example.com</p>
+            <p>+1 234 567 890</p>
+          </div>
+        </div>
+        <div class="sidebar-menu">
+          <ul>
+            <li><a href="#" class="active">Dashboard</a></li>
+            <li><a href="#">Orders</a></li>
+            <li><a href="#">Customers</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Settings</a></li>
+          </ul>
+        </div>
+      </aside>
+      <main class="main-content">
+        <header class="main-header">
+          <h1>Order List</h1>
+          <div class="header-actions">
+            <input type="text" placeholder="Search..." />
+            <button>Add Order</button>
+          </div>
+        </header>
+        <div class="order-list">
+          <table>
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Date</th>
+                <th>Total</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#12345</td>
+                <td>Jane Smith</td>
+                <td>2025-10-20</td>
+                <td>$150.00</td>
+                <td><span class="status shipped">Shipped</span></td>
+              </tr>
+              <tr>
+                <td>#12346</td>
+                <td>Peter Jones</td>
+                <td>2025-10-20</td>
+                <td>$75.50</td>
+                <td><span class="status pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td>#12347</td>
+                <td>Mary Johnson</td>
+                <td>2025-10-19</td>
+                <td>$220.00</td>
+                <td><span class="status cancelled">Cancelled</span></td>
+              </tr>
+              <tr>
+                <td>#12348</td>
+                <td>David Williams</td>
+                <td>2025-10-19</td>
+                <td>$50.25</td>
+                <td><span class="status shipped">Shipped</span></td>
+              </tr>
+              <tr>
+                <td>#12349</td>
+                <td>Chris Brown</td>
+                <td>2025-10-18</td>
+                <td>$300.00</td>
+                <td><span class="status shipped">Shipped</span></td>
+              </tr>
+              <tr>
+                <td>#12350</td>
+                <td>Sarah Miller</td>
+                <td>2025-10-18</td>
+                <td>$95.75</td>
+                <td><span class="status pending">Pending</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
